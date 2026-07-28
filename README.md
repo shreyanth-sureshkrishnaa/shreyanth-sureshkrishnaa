@@ -12,7 +12,11 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
+I build AI systems for cybersecurity analytics and intelligence gathering. 
 
+[shreyanth.com](https://shreyanth.com)
+
+Articles:
 
 [Quantum Computing and the Future of Cybersecurity](https://medium.com/@shreyanthssk/quantum-computing-and-the-future-of-cybersecurity-688a7c167335)
 
