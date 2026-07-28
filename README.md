@@ -12,8 +12,11 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
 </div>
 
+<br>
+<br>
 
+I build AI systems for cybersecurity analytics and intelligence gathering.
 
-I build AI systems for cybersecurity analytics and intelligence gathering. 
-
+```
 [shreyanth.com](https://shreyanth.com)
+```
