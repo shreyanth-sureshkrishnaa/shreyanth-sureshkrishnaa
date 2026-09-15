@@ -14,7 +14,7 @@
 
 <br>
 
-I build AI systems for cybersecurity analytics and intelligence gathering.
+Architecting, evaluating, and hardening LLMs against adversarial threats.
 
 [shreyanth.com](https://shreyanth.com)
 
