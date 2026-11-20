@@ -14,7 +14,7 @@
 
 <br>
 
-Architecting, evaluating, and hardening LLMs against adversarial threats.
+Building Secure AI Infrastructure & Optimizing LLM Inference.
 
 [shreyanth.com](https://shreyanth.com)
 
