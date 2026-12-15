@@ -14,7 +14,7 @@
 
 <br>
 
-Building Secure AI Infrastructure & Optimizing LLM Inference.
+Building Secure and Effective AI Infrastructure.
 
 [shreyanth.com](https://shreyanth.com)
 
